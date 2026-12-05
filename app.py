@@ -30,7 +30,7 @@ st.set_page_config(page_title="TrazaData", page_icon="🌿", layout="wide")
 DB_PATH = Path(os.environ.get("OPS_DB_PATH", Path(__file__).parent / "operations.db"))
 
 # Pon True para exigir inicio de sesión. El código de autenticación queda intacto.
-AUTH_ENABLED = True
+AUTH_ENABLED = False
 
 # ---------------------------------------------------------------------------
 # Constantes. Los valores guardados en la base de datos siguen en inglés (esquema
